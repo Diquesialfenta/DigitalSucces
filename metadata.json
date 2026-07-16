@@ -1,0 +1,6 @@
+{
+  "name": "Agencia Digital Perú",
+  "description": "Landing page minimalista para agencia de desarrollo web y automatizaciones en Perú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
